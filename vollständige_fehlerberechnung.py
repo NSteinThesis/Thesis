@@ -94,7 +94,7 @@ def load_species_over_time(root_folder):
 
 # Daten laden
 species_classic = load_species_over_time("simulation_output_classic")
-species_strang  = load_species_over_time("simulation_output_leapfrog")
+species_strang  = load_species_over_time("simulation_output_strang")
 
 
 # ---------------------------------------------
@@ -566,3 +566,4 @@ df = pd.DataFrame({
 # Ausgabe und Export
 print(df.to_string(index=False))
 df.to_csv("fehler_output2/data/median_runtime_error_extended_3.csv", index=False)
+
